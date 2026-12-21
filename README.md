@@ -50,11 +50,11 @@ docker push edinorog616/custom-nginx:1.0.0
 
 ### Скриншоты
 
-!\[Сборка образа](assets/image4.png)
+![Сборка образа](assets/image4.png)
 
-!\[Публикация образа](assets/image5.png)
+![Публикация образа](assets/image5.png)
 
-!\[Репозиторий Docker Hub](assets/image17.png)
+![Репозиторий Docker Hub](assets/image17.png)
 
 \---
 
@@ -90,13 +90,13 @@ curl http://127.0.0.1:8080
 
 ### Скриншоты
 
-!\[Проверка контейнера и команды запуска](assets/image6.png)
+![Проверка контейнера и команды запуска](assets/image6.png)
 
-!\[Список контейнеров и проверка порта](assets/image7.png)
+![Список контейнеров и проверка порта](assets/image7.png)
 
-!\[Проверка даты, docker ps, логов и Base64](assets/image8.png)
+![Проверка даты, docker ps, логов и Base64](assets/image8.png)
 
-!\[Ответ curl с HTML-страницей](assets/image9.png)
+![Ответ curl с HTML-страницей](assets/image9.png)
 
 \---
 
@@ -163,15 +163,15 @@ docker rm -f custom-nginx-t2
 
 ### Скриншоты
 
-!\[Вывод docker attach и остановка контейнера](assets/image10.png)
+![Вывод docker attach и остановка контейнера](assets/image10.png)
 
-!\[Изменение конфигурации и nginx reload](assets/image11.png)
+![Изменение конфигурации и nginx reload](assets/image11.png)
 
-!\[Проверка портов 80 и 81 внутри контейнера](assets/image12.png)
+![Проверка портов 80 и 81 внутри контейнера](assets/image12.png)
 
-!\[Проверка опубликованного порта с хоста](assets/image13.png)
+![Проверка опубликованного порта с хоста](assets/image13.png)
 
-!\[Принудительное удаление контейнера](assets/image14.png)
+![Принудительное удаление контейнера](assets/image14.png)
 
 \---
 
@@ -213,7 +213,7 @@ docker exec -it debian-t4 sh -c \\\\
 
 ### Скриншот
 
-!\[Общая директория CentOS и Debian](assets/image15.png)
+![Общая директория CentOS и Debian](assets/image15.png)
 
 \---
 
@@ -311,13 +311,13 @@ http://127.0.0.1:9090
 
 В разделе Containers выбран контейнер Nginx, открыта функция **Inspect**. В режиме **Tree** раскрыт объект `Config`. Скриншоты показывают начало и продолжение требуемого диапазона полей, включая `AppArmorProfile` и `Driver`.
 
-!\[Portainer: состояние контейнера](assets/image1.png)
+![Portainer: состояние контейнера](assets/image1.png)
 
-!\[Portainer Inspect: начало объекта](assets/image2.png)
+![Portainer Inspect: начало объекта](assets/image2.png)
 
-!\[Portainer Inspect: поля Config и Env](assets/task5-inspect-middle.png)
+![Portainer Inspect: поля Config и Env](assets/task5-inspect-middle.png)
 
-!\[Portainer Inspect: поле Driver](assets/task5-inspect-driver.png)
+![Portainer Inspect: поле Driver](assets/task5-inspect-driver.png)
 
 ### Удаление одного Compose-манифеста и повторный запуск
 
@@ -346,17 +346,17 @@ sudo docker compose down --remove-orphans
 
 ### Скриншоты
 
-!\[Проверка Registry и вывод страницы Nginx](assets/image3.png)
+![Проверка Registry и вывод страницы Nginx](assets/image3.png)
 
-!\[Проверка сервисов Compose](assets/image16.png)
+![Проверка сервисов Compose](assets/image16.png)
 
-!\[Docker Hub: опубликованный образ](assets/image17.png)
+![Docker Hub: опубликованный образ](assets/image17.png)
 
-!\[Compose: удаление compose.yaml и повторный запуск](assets/task5-remove-compose-up.png)
+![Compose: удаление compose.yaml и повторный запуск](assets/task5-remove-compose-up.png)
 
-!\[Compose: предупреждение и остановка проекта](assets/task5-compose-warning-down.png)
+![Compose: предупреждение и остановка проекта](assets/task5-compose-warning-down.png)
 
-!\[Содержимое compose.yaml с include](assets/task5-compose-yaml.png)
+![Содержимое compose.yaml с include](assets/task5-compose-yaml.png)
 
 \---
 
